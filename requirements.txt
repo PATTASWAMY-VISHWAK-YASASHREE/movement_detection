@@ -5,7 +5,7 @@ pillow==10.0.1
 plyer==2.1.0
 matplotlib==3.7.2
 ultralytics==8.0.196
-torch==2.0.1
+torch==2.8.0
 torchvision==0.15.2
 psycopg2-binary==2.9.7
 flask==2.3.3
